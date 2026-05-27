@@ -1,33 +1,3 @@
-# New-User Onboarding Flow — NYX.Today
-
-> A new-user activation experience designed to reduce drop-off and guide users to their first value moment faster.
-
-**Role:** Product Development Associate at NYX.Today
-**Ownership:** End-to-end — user research, flow design, frontend development
-**Status:** Built, ready to deploy
-
----
-
-## The Problem
-
-NYX.Today's existing signup-to-activation path was fragmented — new users landed without clear next steps, scattered across multiple unconnected screens, and dropped off before connecting their first data source. The product's value (unified marketing analytics) was 4+ steps deep, and most users never got there.
-
-## What I Built
-
-A guided onboarding flow that maps the activation journey from signup to first meaningful interaction, with three core design principles:
-
-| Principle | What it means |
-|---|---|
-| **Progressive disclosure** | Show only what the user needs at each step — no overwhelming forms |
-| **Fast time-to-value** | Get users to a working dashboard within [X] steps, not a config marathon |
-| **Reduce decision friction** | Smart defaults + clear primary actions on every screen |
-
----
-
-
-
-
-
 
 # NYX Onboarding (React + TS)
 
